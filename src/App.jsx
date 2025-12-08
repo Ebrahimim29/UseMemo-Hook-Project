@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import OptimizedComponent from './CallBackComponent'
 import NormalComponent from './NormalComponent'
 
 
@@ -8,6 +8,7 @@ function App() {
   return (
     <>
       <NormalComponent/>
+      <OptimizedComponent/>
     </>
   )
 }
